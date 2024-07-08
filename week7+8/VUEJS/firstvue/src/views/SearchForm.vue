@@ -1,5 +1,5 @@
-//-----------------------------------//
-//SearchForm.vue
+<!-- //-----------------------------------//
+//SearchForm.vue -->
 <template>
     <div>
         <h2>Filter Learn Vue Articles</h2>
